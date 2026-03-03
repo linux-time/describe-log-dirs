@@ -1,6 +1,7 @@
 # Describe Log Dirs - Kafka 日志目录查询工具
 
 这是一个独立的 Go 程序，用于查询 Kafka broker 的日志目录信息。
+由于confluent-kafka-python还未实现describe_log_dirs方法，不得不从golang版本中将其提取出来。
 
 ## 功能
 
